@@ -15,6 +15,10 @@ An assistive system for analyzing and enhancing images for **Color Vision Defici
 - 📊 Visual comparison dashboard
 - 🤖 AI-based analysis report in terminal
 
+## 🗂️ Dataset
+
+This project uses sample images inspired by the **COCO (Common Objects in Context) Dataset**, a large-scale dataset widely used for image recognition, object detection, and segmentation tasks.
+
 ---
 
 ## 🖼️ Output
